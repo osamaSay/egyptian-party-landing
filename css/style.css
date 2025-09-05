@@ -1,0 +1,91 @@
+/* Start Open Icon */
+
+.open 
+{
+    height: 100vh;
+    width: 270px;
+    z-index: 10;
+    left: -270px;
+    top: 0;
+    background-color: brown;
+    transition: all .5s;
+}
+.open .close {
+    font-size: 30px;
+    right: 10px;
+    color: #fff;
+    cursor: pointer;
+}
+.open li {
+    padding-block: 20px;
+}
+.open li a {
+    text-decoration: none;
+    font-size: 22px;
+    color: #fff;
+}
+.openIcon {
+    right: -115px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 30px;
+    cursor: pointer;
+    transition: all .5s;
+}
+/* End Open Icon */
+
+/* Start Home */
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    flex-direction: column;
+    color: #fff;
+    background-image: linear-gradient(#00000046,#00000046), url('../images/7036146-egypt-pyramids-giza.jpg');
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+}
+.home h1 {
+    font-size: 55px;
+}
+.home p {
+    font-size: 24px;
+}
+/* End Home */
+
+/* Start Accordion */
+.accordion {
+    background-color: #00000044;
+    min-height: 300px;
+}
+.acc h3 {
+    background-color: brown;
+    color: #fff;
+    text-transform: uppercase;
+}
+.acc > div {
+    background-color: rgba(255, 255, 0, 0.353);
+    text-align: justify;
+    text-transform: capitalize;
+    line-height: 1.7;
+    display: none;
+}
+
+.time {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-block: 40px;
+    background-image: linear-gradient(#00000046,#00000046), url('../images/7036146-egypt-pyramids-giza.jpg');
+}
+.time .data {
+    text-align: center;
+    padding: 50px 20px;
+    border: 1px solid #fff;
+    font-size: 22px;
+    margin-block: 30px;
+    color: #fff;
+}
+/* End Accordion */
